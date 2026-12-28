@@ -2,6 +2,7 @@
 # **Contributors**
 <!-- prettier-ignore-start -->
 - [Ye Pyae Aung](github.com/YePyaeAung)
+- [Aruldavid](https://github.com/aruld3963-hub)
 - [Akshat Sharma](github.com/akshatcoder-hash)
 - [Vincent Limo](https://github.com/v-limo)
 - [Rahul Ghetia](https://github.com/Rahul6725)
